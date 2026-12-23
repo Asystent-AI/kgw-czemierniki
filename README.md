@@ -44,6 +44,9 @@ Dwa obrazy ciągnie z tej domeny, bo w ręcznym mailu nie ma jak osadzić `cid`:
   (2 x wymiar wyświetlania), z `input/KGW_Czemierniki_-_Logo_pionowe_bez_tła.png`.
   **PNG, nie webp** (Outlook nie renderuje webp).
 
+- `poczta/gora-v3.png`: góra szablonu maila "Bartosz Michalski - KGW Czemierniki" w Gmailu Koła
+  (od 23.12.2026). Nowy wygląd zapisuj pod nową nazwą, bo stary plik wyświetla się w wysłanych mailach.
+
 Jeśli któryś z tych plików zniknie ze `static/`, stopka maili rozsypie się u odbiorców,
 a nie u nas.
 
