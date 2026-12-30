@@ -1,6 +1,6 @@
 /* ============================================================
-   Klub Pasjonatów Ogrodnictwa Czemierniki
-   Paleta z logotypu: fiolet #461571 / #CE77D6, zieleń #5B952F / #3A7322
+   Koło Gospodyń Wiejskich Czemierniki (układ wspólny ze stroną Klubu Pasjonatów)
+   Paleta z logo Koła od 30.12.2026: fiolet #442BAF / #31178E, zieleń #5B952F / #3A7322
    Fonty: Bricolage Grotesque (nagłówki), Manrope (tekst)
    ============================================================ */
 
@@ -23,16 +23,16 @@
 /* ---------- Tokeny ---------- */
 :root {
   color-scheme: light;
-  --f950: #2A0C46;
-  --f900: #36105A;
-  --f800: #461571;
-  --f700: #5A2495;
-  --f600: #7139B3;
-  --f500: #9059C9;
-  --f300: #C99BE0;
-  --f200: #E3C8F0;
-  --f100: #F2E8F9;
-  --f50:  #FAF5FD;
+  --f950: #1C0F57;
+  --f900: #27127A;
+  --f800: #31178E;
+  --f700: #442BAF;
+  --f600: #5B45C8;
+  --f500: #7866DA;
+  --f300: #B1A6EC;
+  --f200: #D2CBF5;
+  --f100: #EAE7FB;
+  --f50:  #F6F5FE;
   --z800: #2C5A17;
   --z700: #3A7322;
   --z600: #4A8827;
@@ -41,18 +41,18 @@
   --z200: #CBE3A8;
   --z100: #E9F3D9;
   --z50:  #F6FAEE;
-  --atrament: #241533;
-  --tekst: #453A54;
-  --tekst-2: #6B6078;
-  --linia: #E9E2F1;
+  --atrament: #1B1638;
+  --tekst: #423F58;
+  --tekst-2: #625F7A;
+  --linia: #E4E1F3;
   /* ramka pola formularza musi mieć 3:1 wobec bieli (WCAG 1.4.11), inaczej senior
      na telefonie w słońcu nie widzi, gdzie zaczyna się pole */
-  --linia-pola: #9B86BC;
+  --linia-pola: #8881BD;
   --bialy: #FFFFFF;
   --naglowki: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
   --tekstowa: 'Manrope', 'Segoe UI', sans-serif;
-  --cien-1: 0 1px 2px rgba(70, 21, 113, .06), 0 4px 16px rgba(70, 21, 113, .07);
-  --cien-2: 0 2px 4px rgba(70, 21, 113, .08), 0 12px 32px rgba(70, 21, 113, .14);
+  --cien-1: 0 1px 2px rgba(49, 23, 142, .06), 0 4px 16px rgba(49, 23, 142, .07);
+  --cien-2: 0 2px 4px rgba(49, 23, 142, .08), 0 12px 32px rgba(49, 23, 142, .14);
   --luk: 18px;
   --luk-panel: 22px;
   --luk-foto: clamp(20px, 2.4vw, 32px);
@@ -149,7 +149,7 @@ a:hover > .godlo { transform: rotate(-8deg); }
 
 /* ---------- Przyciski ---------- */
 .przycisk {
-  --poswiata: 70, 21, 113;
+  --poswiata: 49, 23, 142;
   position: relative; overflow: hidden; isolation: isolate;
   display: inline-block; font-family: var(--tekstowa); font-weight: 700; font-size: 1rem;
   text-align: center;
@@ -308,7 +308,7 @@ a:hover > .godlo { transform: rotate(-8deg); }
 .pas {
   position: relative; overflow: hidden;
   background: linear-gradient(120deg, var(--f900) 0%, var(--f800) 55%, var(--f700) 100%);
-  color: #EFE6F8; border-radius: clamp(0px, 3vw, 28px);
+  color: #E8E8FC; border-radius: clamp(0px, 3vw, 28px);
   margin-inline: auto; max-width: 1180px;
 }
 .pas::before {
@@ -339,7 +339,7 @@ dialog.podglad {
   border: none; border-radius: 16px; padding: 0; max-width: min(92vw, 1100px);
   background: var(--f950); box-shadow: 0 24px 80px rgba(0, 0, 0, .5);
 }
-dialog.podglad::backdrop { background: rgba(26, 8, 46, .82); backdrop-filter: blur(4px); }
+dialog.podglad::backdrop { background: rgba(17, 12, 50, .82); backdrop-filter: blur(4px); }
 /* bez tego strona pod otwartym podglądem przewija się palcem razem ze zdjęciem */
 body:has(dialog.podglad[open]) { overflow: hidden; }
 dialog.podglad img { max-height: 84vh; width: auto; max-width: 100%; margin-inline: auto; }
@@ -365,7 +365,7 @@ dialog.podglad :is(.p-strzalka, .p-zamknij):is(:hover, :focus-visible) {
 dialog.podglad .p-licznik {
   position: absolute; left: 50%; bottom: .8rem; transform: translateX(-50%);
   margin: 0; padding: .3rem 1rem; border-radius: 999px;
-  background: rgba(36, 21, 51, .78); color: #fff; font-size: .82rem; font-weight: 700;
+  background: rgba(27, 22, 56, .78); color: #fff; font-size: .82rem; font-weight: 700;
   letter-spacing: .04em; white-space: nowrap;
 }
 
@@ -506,7 +506,7 @@ ul.lista-ok li::before {
 .formularz .pole textarea { min-height: 9.5rem; resize: vertical; }
 .formularz .pole input[type="file"] {
   width: 100%; font: inherit; font-size: .92rem; color: var(--tekst-2);
-  border: 1.5px dashed #D8CFE5; border-radius: 12px; padding: .55rem .65rem;
+  border: 1.5px dashed #D0D2E8; border-radius: 12px; padding: .55rem .65rem;
   background: var(--bialy); cursor: pointer; transition: border-color var(--przej);
 }
 .formularz .pole input[type="file"]:hover { border-color: var(--f500); }
@@ -732,8 +732,8 @@ ul.lista-ok li::before {
 .kontakt-blok .kontakt-blok-osoba { font-size: .92rem; color: var(--tekst-2); margin-bottom: .9rem; }
 
 /* ---------- Stopka ---------- */
-.dol { background: var(--f950); color: #C9B8DD; margin-top: clamp(1.5rem, 3vw, 2rem); }
-.dol a { color: #E6D9F3; }
+.dol { background: var(--f950); color: #BBBCE3; margin-top: clamp(1.5rem, 3vw, 2rem); }
+.dol a { color: #DCDCF8; }
 .dol a:hover { color: #fff; }
 .dol-siatka {
   display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 3fr) minmax(0, 3fr);
@@ -744,20 +744,16 @@ ul.lista-ok li::before {
    (0,1,1) wygrywa z globalną h1,h2,h3,h4 (0,0,1). */
 .dol h2 { color: #fff; font-size: .95rem; text-transform: uppercase; letter-spacing: .1em; margin-bottom: .9rem; }
 .dol .o-klubie { display: flex; gap: 1.1rem; align-items: flex-start; }
-/* Logotyp w stopce: biała plakietka pod przezroczystym znakiem. Plik jest przycięty
-   do zawartości, więc padding plakietki jest jej jedynym marginesem.
-   margin-top 6px to odległość górnej krawędzi pudełka wiersza od linii wersalika przy
-   .95rem/1.65 (half-leading 2,04 px + nadwyżka ascendera nad wersalikiem 4 px). Dzięki
-   temu plakietka zaczyna się dokładnie tam, gdzie pierwsza litera akapitu obok.
-   Szerokość 120 px, a nie 152: przy 152 na akapit zostawały 32 znaki w wierszu. */
-.dol .o-klubie .logo-pion {
-  flex: none; width: 120px; height: auto; background: var(--bialy);
-  border-radius: 18px; padding: 12px 13px; align-self: start; margin-top: 6px;
+/* Logo w stopce: okrągłe, z cienką białą obwódką, żeby fioletowy pierścień odcinał się
+   od ciemnego tła. margin-top 6px wyrównuje górę koła do linii wersalika akapitu obok. */
+.dol .o-klubie .logo-stopka {
+  flex: none; width: 120px; height: 120px; background: var(--bialy);
+  border-radius: 50%; padding: 4px; align-self: start; margin-top: 6px;
 }
 .dol .o-klubie p { font-size: .95rem; margin: 0; }
 .dol ul { list-style: none; margin: 0; padding: 0; }
 .dol li { margin-bottom: .5rem; font-size: .95rem; }
-.dol .dane { font-size: .9rem; color: #A891C4; line-height: 1.75; }
+.dol .dane { font-size: .9rem; color: #9697CC; line-height: 1.75; }
 
 .dol-kontakt { display: grid; gap: .35rem; }
 .dol-kontakt li { margin: 0; }
@@ -769,27 +765,27 @@ ul.lista-ok li::before {
 .dol-kontakt a:hover { background: rgba(255, 255, 255, .08); }
 .dol-kontakt .ikona {
   flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
-  background: rgba(255, 255, 255, .09); color: #D9C4EE; transition: background var(--przej), color var(--przej);
+  background: rgba(255, 255, 255, .09); color: #C9C9F6; transition: background var(--przej), color var(--przej);
 }
 .dol-kontakt .ikona svg { width: 19px; height: 19px; }
 .dol-kontakt a:hover .ikona { background: var(--f600); color: #fff; }
 .dol-kontakt b { display: block; color: #fff; font-size: .97rem; line-height: 1.3; overflow-wrap: anywhere; }
-.dol-kontakt small { display: block; font-size: .9rem; color: #A891C4; }
+.dol-kontakt small { display: block; font-size: .9rem; color: #9697CC; }
 
 .dol .dane-konto {
   margin: .9rem 0 0; padding: .75rem .95rem; border-radius: 12px;
-  background: rgba(255, 255, 255, .06); color: #E6D9F3; font-size: .9rem;
+  background: rgba(255, 255, 255, .06); color: #DCDCF8; font-size: .9rem;
   letter-spacing: .02em; line-height: 1.45; overflow-wrap: anywhere;
 }
 .dol .dane-konto span {
   display: block; font-size: .85rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .12em; color: #A891C4; margin-bottom: .15rem;
+  letter-spacing: .12em; color: #9697CC; margin-bottom: .15rem;
 }
-.dol .dane-konto em { display: block; font-style: normal; font-size: .88rem; color: #C9B8DD; margin-bottom: .2rem; }
+.dol .dane-konto em { display: block; font-style: normal; font-size: .88rem; color: #BBBCE3; margin-bottom: .2rem; }
 /* --f500 daje na tle stopki 3,6:1, a na podświetleniu hover 2,95:1, czyli poniżej progu 3:1 */
 .dol :focus-visible { outline-color: var(--f300); }
 
-.dol-pasek { border-top: 1px solid rgba(255, 255, 255, .12); padding-block: 1.1rem; font-size: .9rem; color: #A891C4; }
+.dol-pasek { border-top: 1px solid rgba(255, 255, 255, .12); padding-block: 1.1rem; font-size: .9rem; color: #9697CC; }
 .dol-pasek .szeroko { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; justify-content: space-between; align-items: center; }
 /* nota o prawach kurczy się i zawija w sobie, zamiast spychać całą nawigację do
    osobnego rzędu: bez tego dłuższy zestaw linków rozbijał pasek na dwa piętra
@@ -1006,7 +1002,7 @@ nav.spis a:hover { text-decoration: underline; }
    w wierszu. Logotyp idzie wtedy nad akapit i oddaje mu całą szerokość. */
 @media (max-width: 460px) {
   .dol .o-klubie { flex-direction: column; gap: .9rem; }
-  .dol .o-klubie .logo-pion { margin-top: 0; }
+  .dol .o-klubie .logo-stopka { margin-top: 0; }
 }
 
 /* efekty pod kursorem zostają „przyklejone” po tapnięciu na telefonie */

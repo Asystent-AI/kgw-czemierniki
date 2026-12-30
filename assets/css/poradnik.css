@@ -6,24 +6,24 @@
    ============================================================ */
 
 /* ---------- Tokeny ----------
-   Jasna kolorystyka strony Koła (main.css: fiolet #461571-#5A2495, linie #E9E2F1, tekst #241533-#453A54).
-   Tryb nocny tylko z wyboru: głęboki śliwkowy fiolet, w jednej rodzinie ze stopką strony (#2A0C46). */
+   Jasna kolorystyka strony Koła (main.css: fiolet #31178E-#442BAF, linie #E4E1F3, tekst #1B1638-#423F58).
+   Tryb nocny tylko z wyboru: głęboki śliwkowy fiolet, w jednej rodzinie ze stopką strony (#1C0F57). */
 .poradnik {
   --page: #fff;
-  --ground: #f8f4fc;
+  --ground: #f5f5fe;
   --paper: #fff;
-  --ink: #2a1d3a;
-  --muted: #675c74;
-  --accent: #5a2495;
-  --accent-strong: #5a2495;
-  --accent-hover: #461571;
+  --ink: #21203e;
+  --muted: #5e5f78;
+  --accent: #442baf;
+  --accent-strong: #442baf;
+  --accent-hover: #31178E;
   --accent-ink: #fff;
-  --accent-soft: #f2e8f9;
-  --edge: #e9e2f1;
-  --edge-ui: #9b86bc;
-  --panel: #f5eefb;
-  --focus: #9059c9;
-  --hl: #ead9f7;
+  --accent-soft: #eae7fb;
+  --edge: #e4e1f3;
+  --edge-ui: #8881bd;
+  --panel: #eff0fe;
+  --focus: #7866da;
+  --hl: #ddddfe;
   --warn-bg: #fdf3e2;
   --warn-edge: #c9822b;
   --warn-ink: #4c3313;
@@ -40,21 +40,21 @@
   padding-bottom: 1px;
 }
 .poradnik[data-theme=dark] {
-  --page: #150f1c;
-  --ground: #1b1424;
-  --paper: #231a2e;
-  --ink: #f1ecf6;
-  --muted: #bfb3cd;
-  --accent: #d7b6f6;
-  --accent-strong: #7139b3;
-  --accent-hover: #8048c2;
+  --page: #11111e;
+  --ground: #161626;
+  --paper: #1c1c31;
+  --ink: #ededf8;
+  --muted: #b5b6d2;
+  --accent: #bebeff;
+  --accent-strong: #5b45c8;
+  --accent-hover: #6154d0;
   --accent-ink: #fff;
-  --accent-soft: #35274a;
-  --edge: #382c48;
-  --edge-ui: #7d6c94;
-  --panel: #2b2139;
-  --focus: #c99be0;
-  --hl: #4a3166;
+  --accent-soft: #2b2a4e;
+  --edge: #2f2f4c;
+  --edge-ui: #70709a;
+  --panel: #24243c;
+  --focus: #b1a6ec;
+  --hl: #3a376d;
   --warn-bg: #3a2c17;
   --warn-edge: #e0a050;
   --warn-ink: #f7e3c4;
@@ -77,7 +77,7 @@ html:not(.js) .poradnik .js-control { display: none !important; }
 .poradnik button, .poradnik select, .poradnik summary { cursor: pointer; }
 .poradnik button:disabled { opacity: .45; cursor: default; }
 .poradnik :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-.poradnik .reader-skip:focus-visible { outline-color: #461571; }
+.poradnik .reader-skip:focus-visible { outline-color: #31178E; }
 /* Longhand text-wrap-style: skrót text-wrap przywracałby zawijanie elementom z white-space: nowrap. */
 .poradnik :is(p, li, figcaption span, .topic-desc, .download-cards span) { text-wrap-style: pretty; }
 .poradnik :is(h1, h2, h3, h4, .topic-title) { text-wrap-style: balance; }
@@ -91,8 +91,8 @@ html:not(.js) .poradnik .js-control { display: none !important; }
 .reader-skip {
   position: absolute; left: 16px; z-index: 60; transform: translateY(-300%);
   padding: 12px 18px; min-height: 44px; border-radius: 8px;
-  background: #fff; color: #461571 !important; font-weight: 700;
-  outline: 3px solid #461571; text-decoration: none;
+  background: #fff; color: #31178E !important; font-weight: 700;
+  outline: 3px solid #31178E; text-decoration: none;
 }
 .reader-skip:focus { transform: translateY(8px); }
 
@@ -183,7 +183,7 @@ html:not(.js) .poradnik .js-control { display: none !important; }
   position: absolute; left: 12px; padding: 5px 11px; border-radius: 999px;
   font-size: var(--ui-xs); font-weight: 700; line-height: 1.3;
 }
-.topic-page { top: 12px; background: #ffffffeb; color: #2a1d3a; }
+.topic-page { top: 12px; background: #ffffffeb; color: #21203e; }
 .topic-extra { bottom: 12px; background: var(--accent-strong); color: var(--accent-ink); }
 .topic-copy { display: block; position: relative; padding: 18px 60px 20px 20px; }
 .topic-title { display: block; font-family: var(--naglowki); font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: var(--ink); margin-bottom: 6px; }
@@ -368,9 +368,9 @@ html:not(.js) .poradnik .js-control { display: none !important; }
 .guide-chapter .box { padding: 22px 24px; border-radius: 16px; background: var(--panel); margin: 24px 0; border-left: 4px solid var(--edge-ui); }
 .guide-chapter .box p:last-child, .guide-chapter .box ul:last-child { margin-bottom: 0; }
 .guide-chapter .box.ciepla { background: #fdf3e6; border-left-color: #cc8432; color: #432c12; }
-.guide-chapter .box.noc { background: #f1edfa; border-left-color: #6b4fb0; color: #2a1f45; }
+.guide-chapter .box.noc { background: #edeefc; border-left-color: #5856b6; color: #222248; }
 .guide-chapter .box.ziel { background: #f0f7e6; border-left-color: #5b952f; color: #223619; }
-.guide-chapter .box.sprzet { background: #f5f2f7; border-left-color: #8c8299; color: #2f2a36; }
+.guide-chapter .box.sprzet { background: #f3f3f8; border-left-color: #84859d; color: #2b2b38; }
 .guide-chapter .alarm, .guide-chapter .ostr { background: #fdf0ec; border-left: 4px solid #b3402a; color: #47231a; }
 .guide-chapter .alarm h3, .guide-chapter .ostr h3 { color: #8a2c1b; }
 .guide-chapter .box :is(h3, a) { color: inherit; }
@@ -696,17 +696,17 @@ html:not(.js) .poradnik .js-control { display: none !important; }
 }
 .guide-downloads h2 { color: #1f3314; font-size: 2.3rem; line-height: 1.15; }
 .guide-downloads p { font-size: var(--ui-m); }
-.guide-downloads .guide-eyebrow { color: #5a2495; }
+.guide-downloads .guide-eyebrow { color: #442baf; }
 .download-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .download-cards a {
   display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: var(--radius); text-decoration: none;
-  background: #fff; color: #2a1d3a; border: 1px solid #cfe2b4; transition: border-color .2s, box-shadow .25s, transform .25s var(--ease);
+  background: #fff; color: #21203e; border: 1px solid #cfe2b4; transition: border-color .2s, box-shadow .25s, transform .25s var(--ease);
 }
-.download-cards a:hover { border-color: #9b86bc; box-shadow: 0 12px 26px #2c5a1717; transform: translateY(-2px); }
+.download-cards a:hover { border-color: #8881bd; box-shadow: 0 12px 26px #2c5a1717; transform: translateY(-2px); }
 .file-type { font-size: var(--ui-xs); font-weight: 800; letter-spacing: .1em; color: #4f5849; }
-.download-cards strong { font-family: var(--naglowki); font-size: 1.2rem; color: #241533; }
+.download-cards strong { font-family: var(--naglowki); font-size: 1.2rem; color: #1B1638; }
 .download-cards span:not(.file-type) { font-size: var(--ui-s); }
-.download-cards small { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 12px; font-size: var(--ui-s); font-weight: 700; color: #5a2495; }
+.download-cards small { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 12px; font-size: var(--ui-s); font-weight: 700; color: #442baf; }
 .download-cards small .ico { width: 19px; height: 19px; }
 
 .guide-sources { max-width: 1000px; padding: 0 30px; margin: 0 auto 60px; }
@@ -732,23 +732,23 @@ html:not(.js) .poradnik .js-control { display: none !important; }
 .guide-funding .funding-note { font-size: var(--ui-xs); color: #5f5f5f; }
 
 /* ---------- Tryb nocny: cała strona ---------- */
-html[data-reader=dark] body { background: #150f1c; }
-html[data-reader=dark] .gora { background: rgba(21, 15, 28, .92); border-bottom-color: #2f2540; }
-html[data-reader=dark] .gora .marka, html[data-reader=dark] .gora .menu a:not(.przycisk), html[data-reader=dark] .menu-guzik { color: #f1ecf6; }
+html[data-reader=dark] body { background: #11111e; }
+html[data-reader=dark] .gora { background: rgba(17, 17, 30, .92); border-bottom-color: #272843; }
+html[data-reader=dark] .gora .marka, html[data-reader=dark] .gora .menu a:not(.przycisk), html[data-reader=dark] .menu-guzik { color: #ededf8; }
 html[data-reader=dark] .gora .marka small { color: #b9dc98; }
-html[data-reader=dark] .gora .menu a[aria-current=page] { color: #d7b6f6; border-bottom-color: #d7b6f6; }
-@media (max-width: 900px) { html[data-reader=dark] .gora .menu { background: #1b1424; border-color: #382c48; } }
+html[data-reader=dark] .gora .menu a[aria-current=page] { color: #bebeff; border-bottom-color: #bebeff; }
+@media (max-width: 900px) { html[data-reader=dark] .gora .menu { background: #161626; border-color: #2f2f4c; } }
 .poradnik[data-theme=dark] .guide-chapter .box.ciepla { background: #33261a; border-left-color: #e0a050; color: #f7e6cc; }
-.poradnik[data-theme=dark] .guide-chapter .box.noc { background: #2a2242; border-left-color: #a78be6; color: #ebe4fb; }
+.poradnik[data-theme=dark] .guide-chapter .box.noc { background: #232444; border-left-color: #9193ee; color: #e4e6fe; }
 .poradnik[data-theme=dark] .guide-chapter .box.ziel { background: #22301d; border-left-color: #8cc65a; color: #e4efd8; }
-.poradnik[data-theme=dark] .guide-chapter .box.sprzet { background: #2c2633; border-left-color: #b3a9c0; color: #ece7f1; }
+.poradnik[data-theme=dark] .guide-chapter .box.sprzet { background: #272835; border-left-color: #abacc4; color: #e8e8f3; }
 .poradnik[data-theme=dark] .guide-chapter :is(.alarm, .ostr) { background: #3a1e20; border-left-color: #ff8a6b; color: #fbe1d9; }
 .poradnik[data-theme=dark] .guide-chapter :is(.alarm, .ostr) h3 { color: #ffc2b2; }
 /* Ilustracje bez ramki: tylko lekko przygaszone, żeby jasna akwarela nie raziła w nocy. */
 .poradnik[data-theme=dark] .topic-image img, .poradnik[data-theme=dark] .guide-hero-image img { filter: brightness(.92); }
 .poradnik[data-theme=dark] .guide-chapter img:not([src$=".svg"]):not(.qr img) { filter: brightness(.9); }
 .poradnik[data-theme=dark] .guide-chapter .aed { shape-outside: none; }
-.poradnik[data-theme=dark] .topic-page { background: #231a2eeb; color: #f1ecf6; }
+.poradnik[data-theme=dark] .topic-page { background: #231a2eeb; color: #ededf8; }
 .poradnik[data-theme=dark] .guide-downloads { background: linear-gradient(135deg, #1d2818, #18210f); border-color: #2e3d24; color: #e4ecd6; }
 .poradnik[data-theme=dark] .guide-downloads h2 { color: #eef4e2; }
 .poradnik[data-theme=dark] .guide-downloads .guide-eyebrow { color: #b9dc98; }
@@ -756,9 +756,9 @@ html[data-reader=dark] .gora .menu a[aria-current=page] { color: #d7b6f6; border
 .poradnik[data-theme=dark] .download-cards a:hover { border-color: #b9dc98; box-shadow: 0 12px 26px #0006; }
 .poradnik[data-theme=dark] .download-cards strong { color: #f1f6e8; }
 .poradnik[data-theme=dark] .download-cards .file-type { color: #b9dc98; }
-.poradnik[data-theme=dark] .download-cards small { color: #d7b6f6; }
+.poradnik[data-theme=dark] .download-cards small { color: #bebeff; }
 .poradnik[data-theme=dark] .guide-funding { background: var(--page); border-top-color: var(--edge); }
-.poradnik[data-theme=dark] .funding-card { background: #f6f2f9; border-radius: var(--radius-card); padding: 30px 26px; }
+.poradnik[data-theme=dark] .funding-card { background: #f3f3fb; border-radius: var(--radius-card); padding: 30px 26px; }
 .poradnik[data-theme=dark] .siren-live { background: #4a1418; }
 
 /* ---------- Tryb skupienia ---------- */

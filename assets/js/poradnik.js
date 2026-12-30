@@ -198,12 +198,12 @@
   // nocna tylko z wyboru użytkownika (klucz 'motyw'; dawny 'theme' z ustawieniem systemu pomijamy).
   const themeMeta = document.querySelector('meta[name="theme-color"]');
   // Kolor Koła na sztywno: skrypt w nagłówku mógł już podmienić meta na kolor nocny.
-  const lightThemeColor = '#461571';
+  const lightThemeColor = '#31178E';
   function setTheme(dark) {
     root.dataset.theme = dark ? 'dark' : 'light';
     if (dark) html.dataset.reader = 'dark'; else delete html.dataset.reader;
     $('reader-theme').setAttribute('aria-pressed', String(dark));
-    if (themeMeta) themeMeta.content = dark ? '#150f1c' : lightThemeColor;
+    if (themeMeta) themeMeta.content = dark ? '#11111e' : lightThemeColor;
   }
   setTheme(store.read('motyw') === 'dark');
   $('reader-theme').addEventListener('click', () => {const dark = root.dataset.theme !== 'dark';setTheme(dark);store.write('motyw', dark ? 'dark' : 'light');});

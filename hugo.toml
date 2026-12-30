@@ -13,9 +13,9 @@ disableKinds = ['taxonomy', 'term']
   email = 'kgw.czemierniki@gmail.com'
   facebook = 'https://www.facebook.com/kgw.czemierniki'
   pasjonaci = 'https://pasjonaci.czemierniki.org/'
-  # opis domyślnego obrazka udostępnień (static/og.jpg); strona z własnym `images`
+  # opis domyślnego obrazka udostępnień (static/og-kgw.jpg); strona z własnym `images`
   # podaje własny `ogAlt` w front matter
-  ogAlt = 'Uczestnicy pleneru Klubu Pasjonatów Ogrodnictwa w ogrodzie, w złotym świetle na tle burzowego nieba, w rogu odznaka Koła Gospodyń Wiejskich Czemierniki'
+  ogAlt = 'Uczestnicy pleneru Klubu Pasjonatów Ogrodnictwa w ogrodzie, w złotym świetle na tle burzowego nieba, w rogu logo Koła Gospodyń Wiejskich Czemierniki'
   # Statystyki: skrypt z własnej domeny (Traefik przepuszcza tylko /statystyki/script.js
   # i /statystyki/api/send do kontenera umami). Panel: https://statystyki.czemierniki.org
   umami = '/statystyki/script.js'

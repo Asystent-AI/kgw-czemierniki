@@ -30,8 +30,11 @@ Binarka Hugo w `.bin/` katalogu nadrzędnego, wersja przypięta na **0.164.0**.
 - **Zdjęcia** w `static/zdjecia/` to wybór z plenerów Klubu (generuje
   `narzedzia/assety_www.py` w katalogu nadrzędnym).
 
-Assety logo (odznaka, favicon, og.jpg) generuje `narzedzia/assety_kgw.py`
-z `input/KGW_Czemierniki_-_Logo.png` (pieczęć z ciemiernikiem, fiolet i zieleń z tej samej rodziny co znak Klubu).
+Grafiki logo (`logo-kgw*`, `znak-kgw-150.webp`, favicon, `og-kgw.jpg`) generuje `narzedzia/assety_kgw.py`
+z `input/logo-2026-12-30/` (logo z grudnia 2026 w fiolecie z namiotu Koła). Kolory od 30.12.2026:
+fiolet `#442BAF` (przyciski, odnośniki, wyróżnienia), ciemny `#31178E`, zieleń bez zmian. To celowa różnica
+wobec strony Pasjonatów: przy przenoszeniu poprawek CSS nie nadpisuj tokenów `--f*`, `--atrament` i `--linia*`.
+Dawne `odznaka*`, `logotyp-pion*` i `og.jpg` zostają w `static/`, bo korzystają z nich wysłane maile i udostępnienia.
 
 ### Maile pisane ręcznie z Gmaila
 
@@ -44,8 +47,8 @@ Dwa obrazy ciągnie z tej domeny, bo w ręcznym mailu nie ma jak osadzić `cid`:
   (2 x wymiar wyświetlania), z `input/KGW_Czemierniki_-_Logo_pionowe_bez_tła.png`.
   **PNG, nie webp** (Outlook nie renderuje webp).
 
-- `poczta/gora-v3.png`: góra szablonu maila "Bartosz Michalski - KGW Czemierniki" w Gmailu Koła
-  (od 23.12.2026). Nowy wygląd zapisuj pod nową nazwą, bo stary plik wyświetla się w wysłanych mailach.
+- `poczta/gora-v4.png`: góra szablonu maila "Bartosz Michalski - KGW Czemierniki" w Gmailu Koła
+  (od 30.12.2026, nowy fiolet; `gora-v3.png` z 23.12.2026 zostaje dla wysłanych wiadomości). Nowy wygląd zapisuj pod nową nazwą, bo stary plik wyświetla się w wysłanych mailach.
 
 Jeśli któryś z tych plików zniknie ze `static/`, stopka maili rozsypie się u odbiorców,
 a nie u nas.
